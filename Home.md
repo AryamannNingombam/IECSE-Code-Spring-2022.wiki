@@ -1,4 +1,4 @@
-Welcome to the IECSE-Code-Winter-Bootcamp wiki!
+Welcome to the IECSE-Code-Spring-Bootcamp wiki!
 
 Let us first talk about how one should approach a problem in Competitive Coding. There are broadly 4 steps -
 
