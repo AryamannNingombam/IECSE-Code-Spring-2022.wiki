@@ -3,4 +3,4 @@
 ## Week 0
 
 - [Home](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki)
-- [Todo](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/ToDo)
+- [ToDo](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/ToDo)
