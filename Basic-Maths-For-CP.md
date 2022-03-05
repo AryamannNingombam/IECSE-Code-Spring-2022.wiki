@@ -45,7 +45,7 @@ int lcm(int a,int b)
 Combinatorics is the branch of mathematics that deals with combinations of elements belonging to a finite set in accordance with some constraints.
 
 **Principle of Addition**  
-The principle of addition states if a one task can be one done in m ways and another task which is mutually exclusive of the first task can be done in n ways, then the the number of possible ways in which either can be done is m+n.
+The principle of addition states if one task can be done in m ways and another task which is mutually exclusive of the first task can be done in n ways, then the number of possible ways in which either can be done is m+n.
 
 **Principle of Multiplication**   
 The principle of multiplication states that if one task can be done in m ways and another task which is independent of the first task can be done in n ways, after the first task has been performed, then the number of possible ways in which both the tasks can be done is m×n.
@@ -66,11 +66,11 @@ Number of ways you can order n objects taken r at a time. (Order matters.)
 
 For any pair of positive integers n and k, the number of k-tuples of positive integers whose sum is n is equal to the number of (k − 1)-element subsets of a set with n − 1 elements.
 
-Let us say that we need to distribute 7 cookies to 4 kids such that they all have at least 1. We can represent it as stars and bars.
+Let us say that we need to distribute 7 (n) cookies to 4 (k) kids such that they all have at least 1. We can represent it as stars and bars.
 
                                 			* * * | * | * | * *
 
-Here the 4 kids get 3, 1, 1 and 2 cookies respectively. we can say that we can place (k-1) bars between (n-1) spaces between the stars. Thus, the answer is <sup>6</sup>C<sup>3</sub>.
+Here the 4 kids get 3, 1, 1 and 2 cookies respectively. We can say that we can place (k-1) bars between (n-1) spaces between the stars. Thus, the answer is <sup>6</sup>C<sub>3</sub>.
 
 This can be generalized as <sup>(n-1)</sup>C<sub>(k-1)</sub>.
 
@@ -89,65 +89,3 @@ This can be generalized as <sup>(n+k-1)</sup>C<sub>(k-1)</sub>.
 **Properties of Combinations**
 
 ![formulae](https://camo.githubusercontent.com/d2b13c8dcb5240e99277607fd6c707ca13a68fed6a6c01f34f9e791d956c7fcd/68747470733a2f2f7777772e7374756479706167652e696e2f696d616765732f6d617468732f616c67656272612f636f6d62696e6174696f6e2d70726f706572746965732e6a7067)
-
-## Primality
-
-This is one of the most important concepts that you'll encounter in the world of competitive programming.  
-
-A number is said to be prime if it's divisible only by 1 and itself.
-
-For example, 2,3 and 5 are some prime numbers. We'll now look into ways to determine whether a number is prime or not.
-
-One of the most naive algorithms to find out if a number n is prime of not would be to run a loop from 2 to n-1, checking if any number divides the number. If any number does divide n, it's a composite number. Else it's a prime. A simple implementation in C++ would be,
-
-```C++
-bool isPrime(int x)
-{
-    for(int i=2;i<x;i++)
-    {
-        if(x%i == 0)
-            return false;
-    }
-    return true;
-}
-```
-
-But there are ways to make this faster. This loop doesn't need to run until n-1. We can derive that there will be no factor greater than n/2(excluding itself). Hence the loop can run until n/2 and still give us the right answer.
-
-For example, the factors of 10 are, 1 2 3 5 10
-
-We can see that the largest factor excluding 10 is 5. The implementation in C++ would look something like,
-
-```C++
-bool isPrime(int x)
-{
-    for(int i=2;i<x/2;i++)
-    {
-        if(x%i == 0)
-            return false;
-    }
-    return true;
-}
-```
-We can still make this faster. Notice that both the above implementations still visit all the possible proper factors. But to test whether a number's primality, we don't need to check for all possible factors. Consider two proper factors a and b of a number n, such that,
-
-a*b = n
-
-We can prove by contradiction that one of them will be lesser than or equal to sqrt(n).   
-Using this theorem, we can reduce the loop even further to check until sqrt(n) for any possible divisors. The implementation would be,
-
-```C++
-bool isPrime(int x)
-{
-    for(int i=0;i*i<=x;i++)
-    {
-        if(x%i == 0)
-            return false;
-    }
-    return true;
-}
-```
-
-Notice that in this implementation, we hit only half the number of proper divisors.   
-There are many more algorithms for primality test like Fermat's little theorem, Miller-Rabin test, Solovay-Strassen. But we will not look into these just yet.
-
