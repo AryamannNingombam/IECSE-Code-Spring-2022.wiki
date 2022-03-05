@@ -17,3 +17,9 @@
 - [Basic Maths For CP](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/Basic-Maths-For-CP)
 - [Primality](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/Primality)
 - [Bit Manipulation](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/Bit-Manipulation)
+
+## Week 3
+
+- [Modular Arithmetic and Inverse](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/Modular-Arithmetic-and-Inverse)
+- [Recursion](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/Recursion)
+- [Prefix Sum And Kadane's Algorithm](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/Prefix-Sum-And-Kadane's-Algorithm)
