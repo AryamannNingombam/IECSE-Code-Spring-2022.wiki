@@ -44,25 +44,25 @@ int lcm(int a,int b)
 
 Combinatorics is the branch of mathematics that deals with combinations of elements belonging to a finite set in accordance with some constraints.
 
-**Principle of Addition**  
+### Principle of Addition 
 The principle of addition states if one task can be done in m ways and another task which is mutually exclusive of the first task can be done in n ways, then the number of possible ways in which either can be done is m+n.
 
-**Principle of Multiplication**   
+### Principle of Multiplication   
 The principle of multiplication states that if one task can be done in m ways and another task which is independent of the first task can be done in n ways, after the first task has been performed, then the number of possible ways in which both the tasks can be done is m×n.
 
-**Combinations of Objects**  
+### Combinations of Objects 
 Number of ways in which you can select n objects taken r at a time. (Order does not matter.)
 
 <sup>n</sup>C<sub>r</sub> = n! / ( r! (n - r)! )   
 
-**Permutations of Objects**  
+### Permutations of Objects
 Number of ways you can order n objects taken r at a time. (Order matters.)
 
 <sup>n</sup>P<sub>r</sub> = n! / (n - r)!
 
 ## Stars and Bars   
 
-**Theorem one**
+### Theorem one
 
 For any pair of positive integers n and k, the number of k-tuples of positive integers whose sum is n is equal to the number of (k − 1)-element subsets of a set with n − 1 elements.
 
@@ -74,7 +74,7 @@ Here the 4 kids get 3, 1, 1 and 2 cookies respectively. We can say that we can p
 
 This can be generalized as <sup>(n-1)</sup>C<sub>(k-1)</sub>.
 
-**Theorem two**
+### Theorem two
 
 For any pair of positive integers n and k, the number of k-tuples of non-negative integers whose sum is n is equal to the number of multisets of cardinality k − 1 taken from a set of size n + 1.
 
@@ -86,6 +86,6 @@ Here the 4 kids get 3, 0, 2 and 2 cookies respectively. So there are 10 symbols 
 
 This can be generalized as <sup>(n+k-1)</sup>C<sub>(k-1)</sub>.
 
-**Properties of Combinations**
+### Properties of Combinations
 
 ![formulae](https://camo.githubusercontent.com/d2b13c8dcb5240e99277607fd6c707ca13a68fed6a6c01f34f9e791d956c7fcd/68747470733a2f2f7777772e7374756479706167652e696e2f696d616765732f6d617468732f616c67656272612f636f6d62696e6174696f6e2d70726f706572746965732e6a7067)
