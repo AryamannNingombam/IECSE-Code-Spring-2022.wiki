@@ -71,7 +71,7 @@ The reason for this is that the former formula fails if the sum of _low_ and _hi
 ## Lower Bound and Upper Bound Functions
 The lower_bound() method in C++ is used to return an iterator pointing to the first element in the range [first, last) which has a value not less than val. This means that the function returns the index of the next smallest number just greater than or equal to that number. If there are multiple values that are equal to val, lower_bound() returns the index of the first such value.<br>
 Similarly, the upper_bound() method in C++ is used to return an iterator pointing to the first element in the range [first, last) which has a value higher than val. Returns pointer to the position of next higher number than val if container does not contain occurrence of val.<br><br>
-[Use of inbuilt lower_bound() and upper_bound() functions in STL](https://www.geeksforgeeks.org/binary-search-functions-in-c-stl-binary_search-lower_bound-and-upper_bound/)<br><br>
+[Use of built-in lower_bound() and upper_bound() functions in STL](https://www.geeksforgeeks.org/binary-search-functions-in-c-stl-binary_search-lower_bound-and-upper_bound/)<br><br>
 Demonstration of how it works:
 ```c++
 #include <bits/stdc++.h>
