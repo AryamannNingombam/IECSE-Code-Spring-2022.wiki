@@ -17,3 +17,10 @@
 - [Basic Maths For CP](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/Basic-Maths-For-CP)
 - [Primality](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/Primality)
 - [Bit Manipulation](https://github.com/AryamannNingombam/IECSE-Code-Winter-2021-private/wiki/Bit-Manipulation)
+
+## Week 3
+
+- [Recursion](https://www.youtube.com/watch?v=yVdKa8dnKiE&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9)
+- [Prefix Sum](https://www.geeksforgeeks.org/prefix-sum-array-implementation-applications-competitive-programming/)
+- [Modular Exponentiation]()
+- [Kadane's Algorithm](https://www.youtube.com/watch?v=w_KEocd__20)
