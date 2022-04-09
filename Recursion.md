@@ -91,3 +91,5 @@ public int factorial(int n)
 }
 ```
 Again here ```if(x==1)``` is the base case and returns when x is 1 and ```x*factorial(x - 1)``` is the recursive call. Here too we see that x can never go below 1 as long as the initial input is above 1 and we also notice that with every successive recursive call, x gets closer to 1.
+
+Additional Reference: [Recursion Playlist](https://www.youtube.com/watch?v=yVdKa8dnKiE&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9)
