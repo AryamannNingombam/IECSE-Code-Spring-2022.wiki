@@ -20,7 +20,6 @@
 
 ## Week 3
 
-- [Recursion]()
-- [Prefix Sum]()
-- [Modular Exponentiation]()
-- [Kadane's Algorithm]()
+- [Recursion](https://github.com/AryamannNingombam/IECSE-Code-Spring-2022/wiki/Recursion)
+- [Prefix Sum And Kadane's Algorithm](https://github.com/AryamannNingombam/IECSE-Code-Spring-2022/wiki/Prefix-Sum-And-Kadane's-Algorithm)
+- [Modular Arithmetic and Inverse](https://github.com/AryamannNingombam/IECSE-Code-Spring-2022/wiki/Modular-Arithmetic-and-Inverse)
