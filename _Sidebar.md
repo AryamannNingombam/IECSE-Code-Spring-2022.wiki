@@ -20,7 +20,7 @@
 
 ## Week 3
 
-- [Recursion](https://www.youtube.com/watch?v=yVdKa8dnKiE&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9)
-- [Prefix Sum](https://www.geeksforgeeks.org/prefix-sum-array-implementation-applications-competitive-programming/)
+- [Recursion]()
+- [Prefix Sum]()
 - [Modular Exponentiation]()
-- [Kadane's Algorithm](https://www.youtube.com/watch?v=w_KEocd__20)
+- [Kadane's Algorithm]()
