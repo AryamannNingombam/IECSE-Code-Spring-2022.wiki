@@ -12,7 +12,7 @@ Greedy algorithms are often used to solve optimization problems: you want to max
 * Minimize the number of jumps required to cross the pond, but do not fall into the water.
 * Minimize the cost of all edges chosen, but do not disconnect the graph.
 
-When you are trying to write a proof that shows that a greedy algorithm is correct, you often need to show two different results. First, you need to show that your algorithm produces a feasible solution, a solution to the problem that obeys the constraints. For example, when discussing the frog jumping problem, we needed to prove that the series of jumps the greedy algorithm found actually gave a legal path across the pond. Next, you need to show that your algorithm produces an optimal solution, a solution that maximizes or minimizes the appropriate quantity.
+When you are trying to write a proof that shows that a greedy algorithm is correct, you often need to show two different results. First, you need to show that your algorithm produces a feasible solution, a solution to the problem that obeys the constraints. For example, when discussing the jumping problem, we needed to prove that the series of jumps the greedy algorithm found actually gave a legal path across the pond. Next, you need to show that your algorithm produces an optimal solution, a solution that maximizes or minimizes the appropriate quantity.
 
 # Sorting
 Simple algorithms for sorting an array work in O(n<sup>2</sup>) time. Such algorithms are short and usually consist of two nested loops. For example:
